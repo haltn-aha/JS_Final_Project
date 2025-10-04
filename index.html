@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Accessible Photo Gallery</title>
+	<link rel="stylesheet" href="gallery.css">
+	<script src="gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+	<h1>My Accessible Photo Gallery</h1>
+	
+	<div id="image">
+		Hover or focus an image below to display here.
+	</div>
+
+	<!-- 6 images -->
+	<img class="preview" alt="Puppy with bandana" 
+		src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon.jpg" 
+		onmouseover="upDate(this)" onmouseout="unDo()"
+		onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Dog with owner" 
+		src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon2.JPG" 
+		onmouseover="upDate(this)" onmouseout="unDo()"
+		onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Young puppy sitting" 
+		src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon3.jpg" 
+		onmouseover="upDate(this)" onmouseout="unDo()"
+		onfocus="upDate(this)" onblur="unDo()">
+			
+	<img class="preview" alt="Dog running" 
+		src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=300&q=80" 
+		onmouseover="upDate(this)" onmouseout="unDo()"
+		onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Close-up puppy face" 
+		src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=300&q=80" 
+		onmouseover="upDate(this)" onmouseout="unDo()"
+		onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Puppy sleeping" 
+		src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=300&q=80 
+		onmouseover="upDate(this)" onmouseout="unDo()"
+		onfocus="upDate(this)" onblur="unDo()">
+
+
+</body>
+</html>
